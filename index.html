@@ -7,9 +7,33 @@
     <script src="https://cdn.tailwindcss.com"></script>
 </head>
 
-<body class="bg-gray-100 flex items-center justify-center min-h-screen">
+<body class="bg-gray-200 flex items-center justify-center min-h-screen">
 
-    <h1 class="text-3xl font-bold text-blue-600">!hola JavaScript</h1>
+    <div class="bg-white p-8 rounded-lg shadow-lg w-96">
+        <h2 class="text-2x1 font-bold mb-6 text-center text-gray-800">Calculadora de Pendiente</h2>
+
+            <div class="mb-4">
+                <label class="block text-sm font-semibold text-gray-600 mb-1">Punto 1</label>
+                <div class="flex gap-2">
+                    <input type="number" id="x_1" placeholder="X1" class="border border-gray-300" p-2 rounded w-full focus:outline-none focus:ring-2 focus:ring-blue-400">
+                    <input type="number" id="y_1" placeholder="Y1" class="border border-gray-300 p-2 rounded w-full focus:outline-none focus:ring-2 focus:ring-blue-400">
+                </div>
+            </div>
+            <div class="mb-6">
+                <label class="block text-sm font-semibold text-gray-600 mb-1">Punto 2</label>
+                <div class="flex gap-2">
+                    <input type="number" id="x_2" placeholder="X2" class="border border-gray-300 p-2 rounded w-full focus:outline-none focus:ring-2 focus:ring-blue-400">
+                    <input type="number" id="y_2" placeholder="Y2" class="border border-gray-300 p-2 rounded w-full focus:outline-none focus:ring-2 focus:ring-blue-400">
+                </div>
+            </div>
+
+            <button id="btn_calulate" class="w-full bg-blue-600 hover :bg-blue-700 text-white font-bold py-2 px-4 rounded transition-color">Calcular Pendiente</button>
+
+            <div id="results_box" class="mt-6 p-4 bg-blue-50 border border-blue-200 rounded text-center hidden">
+                <p class="text-gray-700">La pendiente (m) es</p>
+                <p id="result_text" class="text-2xl font-bold text-blue-600 mt-1"></p>
+            </div>
+    </div>
 
     <script src="app.js" defer></script>
 </body>
