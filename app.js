@@ -4,6 +4,7 @@ const inputX2 = document.getElementById('x_2');
 const inputY2 = document.getElementById('y_2');
 
 const btn_calculate = document.getElementById('btn_calculate');
+const btn_clear = document.getElementById('btn_clear');
 const results_box = document.getElementById('results_box');
 const result_text = document.getElementById('result_text');
 
@@ -32,4 +33,12 @@ btn_calculate.addEventListener('click', function() {
     result_text.textContent = `La pendiente de la recta que pasa por los puntos es: ${slope}`;
 
     results_box.classList.remove('hidden');
+});
+
+btn_clear.addEventListener('click', function() {
+    inputX1.value = '';
+    inputY1.value = '';
+    inputX2.value = '';
+    inputY2.value = '';
+    results_box.classList.add('hidden');
 });
